@@ -2,6 +2,20 @@
 default:
   @just --list
 
+# Ctrl+C stops the server and frees port 3000: the script is replaced by webpack itself (exec), so no
+# yarn or shell layer sits in between and keeps running after the signal.
+# Serves the site locally at https://localhost:3000 with live reload and opens it in the browser (installs dependencies first if missing)
+serve:
+  #!/usr/bin/env bash
+  set -euo pipefail
+  [ -d node_modules ] || yarn install --frozen-lockfile
+  if pid=$(lsof -tiTCP:3000 -sTCP:LISTEN); then
+    echo "Port 3000 is already in use by: $(ps -o pid=,command= -p "${pid//$'\n'/,}")" >&2
+    echo "Stop that process first (kill $(echo $pid))." >&2
+    exit 1
+  fi
+  exec node_modules/.bin/webpack serve --config webpack.dev.js --open
+
 # Shows the latest release tag
 latest-tag:
   @git tag --list 'v*' --sort=-v:refname | head -n1

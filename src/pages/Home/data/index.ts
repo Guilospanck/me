@@ -33,16 +33,58 @@ export const BADGE_INFO = (): BadgeInfo => ({
 
 export const PROJECTS = (): Projects[] => [
   {
-    title: 'FlashCards',
+    title: 'Elyria',
     type: ProjectType.APP,
-    content: 'A simple and effective Flash Cards application.',
-    url: 'https://flashcards.guilospanck.com/'
+    content: 'Creature-collecting game on a real map. Catch and raise 126 real and mythical species, trade with friends, and send slow mail carried by creatures.',
+    url: 'https://elyriasocial.app/'
   },
   {
-    title: 'Chronos',
+    title: 'Elyria TCG',
+    type: ProjectType.WEBSITE,
+    content: 'Free online card-collecting game set in the world of Elyria. Open a daily pack, build your collection and trade with other players.',
+    url: 'https://tcg.elyriasocial.app/'
+  },
+  {
+    title: 'oh-my-openshell',
+    type: ProjectType.TOOL,
+    content: 'Portable OpenShell config plus osh, a terminal dashboard and installer for managing OpenShell gateways, sandboxes, providers and images.',
+    url: 'https://github.com/Guilospanck/oh-my-openshell'
+  },
+  {
+    title: 'goom',
     type: ProjectType.APP,
-    content: 'Your friendly chronogram app.',
-    url: 'https://chronos.guilospanck.com/'
+    content: 'Local-first screen recorder for the macOS menu bar: screen, window or region, system audio, mic and camera bubble to MP4.',
+    url: 'https://github.com/Guilospanck/goom'
+  },
+  {
+    title: 'Pomokaffee',
+    type: ProjectType.APP,
+    content: 'macOS menu-bar pomodoro with focus mode, Slack pause, full-screen rest blocker, call detection and keep awake.',
+    url: 'https://github.com/Guilospanck/pomokaffee'
+  },
+  {
+    title: 'Money Tracker',
+    type: ProjectType.APP,
+    content: 'Self-hosted, mobile-first personal finance PWA: multi-currency accounts, CSV import/export and daily backups.',
+    url: 'https://github.com/Guilospanck/money-tracker'
+  },
+  {
+    title: 'Fitness Tracker',
+    type: ProjectType.APP,
+    content: 'Self-hosted workout tracker PWA: routines, session logging and per-exercise progression.',
+    url: 'https://github.com/Guilospanck/fitness-tracker'
+  },
+  {
+    title: 'Samsung Notes Tool',
+    type: ProjectType.TOOL,
+    content: 'Export Samsung Notes from a Smart Switch backup to .sdocx and PDF.',
+    url: 'https://github.com/Guilospanck/samsung-notes-tool'
+  },
+  {
+    title: 'WebRTC Docs',
+    type: ProjectType.WEBSITE,
+    content: 'Static docs site about WebRTC, built with Astro and generated from Notion pages.',
+    url: 'https://guilospanck.github.io/webrtc-docs/'
   },
   {
     title: 'modelgen',
